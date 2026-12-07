@@ -1,3 +1,5 @@
+> **Archived fork snapshot.** This repository is retained for historical reference and is not the active Classinus Android updates source. See the canonical repository: [https://github.com/granink/classinus-updates](https://github.com/granink/classinus-updates).
+
 # classinus-updates
 
 Dépôt public qui sert les mises à jour OTA de l'appli Classinus installée sur Android. Il permet de mettre à jour le code web de l'appli sans réinstaller l'APK.
